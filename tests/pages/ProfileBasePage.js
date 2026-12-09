@@ -20,7 +20,7 @@ export class ProfileBasePage {
    * @param {string} [password]
    */
   async loginAndNavigateToProfile(
-    email = process.env.LOGIN_EMAIL || 'abhijith.s+103@duk.ac.in',
+    email = process.env.LOGIN_EMAIL || 'midhun.sb+104@duk.ac.in',
     password = process.env.LOGIN_PASSWORD || 'Test@123'
   ) {
     await this.page.goto(`${this.baseUrl}/login/`, { waitUntil: 'networkidle' });
